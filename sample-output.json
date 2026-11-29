@@ -1,0 +1,33 @@
+{
+ "name": "Odd Duck",
+ "category": "New American restaurant",
+ "address": "1201 S Lamar Blvd, Austin, TX 78704",
+ "phone": "512) 433-6521",
+ "website": "http://oddduckaustin.com/",
+ "rating": 4.7,
+ "reviewsCount": 3883,
+ "mapsUrl": "https://www.google.com/maps/place/Odd+Duck/data=!4m7!3m6!1s0x8644b51f9fffcf8b:0xb12c453f1063a7e7!8m2!3d30.254672!4d-97.762051!16s%2Fg%2F1ptxn2gnl!19sChIJi8__nx-1RIYR56djED9FLLE?authuser=0&hl=en&g_ep=EgoyMDI2MTEyMy4wIJJjKgBIAVAD&rclk=1",
+ "featureId": "0x8644b51f9fffcf8b:0xb12c453f1063a7e7",
+ "placeId": "ChIJi8__nx-1RIYR56djED9FLLE",
+ "searchTerm": "restaurant in Austin",
+ "contactFound": true,
+ "_contact": {
+  "website": "http://oddduckaustin.com/",
+  "emails": [
+   "foh@oddduckaustin.com"
+  ],
+  "phones": [
+   "+15124336521",
+   "5124336521"
+  ],
+  "socialLinks": [
+   "https://www.instagram.com/oddduckaustin",
+   "https://www.facebook.com/oddduckaustin",
+   "https://twitter.com/oddduckaustin"
+  ],
+  "pagesFetched": [
+   "http://oddduckaustin.com/",
+   "http://oddduckaustin.com/about"
+  ]
+ }
+}
