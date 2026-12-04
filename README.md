@@ -149,7 +149,7 @@ The email came from the restaurant's own `/about` page — the contact-path disc
 
 ## Support
 
-Questions, cuisine-pack requests, or a field that came back empty? Contact: **apitoryhq@gmail.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
+Questions, cuisine-pack requests, or a field that came back empty? Contact: **support@apitory.com** — issues are answered publicly in the Actor's Issues tab whenever possible.
 
 ---
 
